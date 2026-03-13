@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>One Media — Pitch Decks</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="shared/css/base.css" />
+  <style>
+    body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+    .landing { text-align: center; max-width: 700px; padding: 2rem; }
+    .brand { font-family: var(--font-display); font-size: 4rem; color: var(--c-text); }
+    .brand span { color: #c8ff00; }
+    .subtitle { color: rgba(240,240,245,0.5); margin: 1rem 0 3rem; }
+    .deck-card {
+      display: flex; align-items: center; justify-content: space-between;
+      background: #13131a; border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 16px; padding: 1.5rem 2rem; text-decoration: none;
+      color: inherit; transition: all 0.3s; margin-bottom: 1rem;
+    }
+    .deck-card:hover { border-color: #c8ff00; transform: translateY(-3px); }
+    .deck-card h3 { font-family: 'Bebas Neue', sans-serif; font-size: 1.75rem; }
+    .deck-card p { font-size: 0.85rem; color: rgba(240,240,245,0.45); margin-top: 0.25rem; }
+    .deck-arrow { color: #c8ff00; font-size: 1.5rem; }
+  </style>
+</head>
+<body>
+  <div class="landing">
+    <div class="brand">ONE <span>MEDIA</span></div>
+    <p class="subtitle">Presentaciones comerciales</p>
+    <a href="brands/expertos/index.html" class="deck-card">
+      <div>
+        <h3>EXPERTOS</h3>
+        <p>Pitch deck para auspiciadores del formato</p>
+      </div>
+      <div class="deck-arrow">→</div>
+    </a>
+  </div>
+</body>
+</html>

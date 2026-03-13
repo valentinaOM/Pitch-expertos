@@ -1,0 +1,32 @@
+{
+  "brand": "Expertos",
+  "tagline": "El formato que conecta marcas con audiencias reales",
+  "description": "Cápsulas de contenido donde especialistas responden las preguntas más buscadas en internet, relacionadas a tu industria.",
+  "kpis": [
+    { "value": 20, "suffix": "+", "label": "Reels por cápsula" },
+    { "value": 100000, "suffix": "+", "label": "Views orgánicas / mes" },
+    { "value": 3663, "suffix": "+", "label": "Seguidores Instagram" },
+    { "value": 1820, "suffix": "+", "label": "Suscriptores YouTube" }
+  ],
+  "platforms": ["YouTube", "YouTube Shorts", "Instagram Reels"],
+  "references": [
+    { "name": "WIRED", "desc": "Expertos responden preguntas de internet" },
+    { "name": "VOX", "desc": "Explicaciones de especialistas" },
+    { "name": "CUT", "desc": "Formato de preguntas reales" }
+  ],
+  "sponsor_model": {
+    "title": "Expertos por [Tu Marca]",
+    "description": "Todos los especialistas abordan temas directamente relacionados a tu industria y marca.",
+    "includes": [
+      "Mención en apertura y cierre de cada cápsula",
+      "Cortina de entrada branded",
+      "Hasta 20 reels con derechos de pauta",
+      "Presencia en YouTube, Shorts e Instagram",
+      "Contenido listo para campañas Meta Ads"
+    ]
+  },
+  "contact": {
+    "instagram": "@onemedia.cl",
+    "web": "www.onemediachile.cl"
+  }
+}

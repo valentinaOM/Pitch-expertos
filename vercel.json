@@ -1,0 +1,14 @@
+{
+  "rewrites": [
+    { "source": "/brands/expertos", "destination": "/brands/expertos/index.html" },
+    { "source": "/expertos", "destination": "/brands/expertos/index.html" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=3600" }
+      ]
+    }
+  ]
+}
